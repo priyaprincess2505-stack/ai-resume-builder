@@ -1,0 +1,6 @@
+{
+  "name": "ATS Resume Builder",
+  "description": "An ATS-optimized fresher resume builder with AI scoring, professional phrasing enhancements, and keyword recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
